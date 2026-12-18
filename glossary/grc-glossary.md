@@ -1,4 +1,4 @@
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/59c513e4-e8c8-4d71-a76f-a143be2e035d" /># GRC Living Glossary — Week 1 Foundations
+# GRC Living Glossary — Week 1 Foundations
 
 | Term | Definition | 1-Line Example |
 | :--- | :--- | :--- |
