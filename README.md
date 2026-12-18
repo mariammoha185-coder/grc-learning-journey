@@ -5,7 +5,6 @@ This repository covers **Section 1** of my GRC learning journey using **SwiftHau
 | Week | Folder | Deliverables / Links | Status |
 | :--- | :--- | :--- | :--- |
 | **Week 1** | [`/week1`](./week1) | [GRC Ethics Charter](./week1/grc-ethics-charter.md) · [Glossary](./glossary/grc-glossary.md) · [Policy Template](./templates/policy-template.md) | Complete |
-| **Week 2** | [`/week2`](./week2) | Risk Assessment & Management | Not Started |
+| **Week 2** | Core IT & Networking Essentials | [IT & Network Asset Inventory](week2/it-network-inventory.md) | Complete |
 | **Week 3** | [`/week3`](./week3) | Compliance Frameworks & Controls | Not Started |
 | **Week 4** | [`/week4`](./week4) | Audit Readiness & Evidence Collection | Not Started |
-
