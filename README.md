@@ -1,6 +1,6 @@
-# GRC Learning Journey — Maryam Mohamed
+# GRC Learning Journey
 
-Hi, I'm **Maryam**, an aspiring **Cybersecurity GRC Analyst** documenting my hands-on progress in Governance, Risk, and Compliance.
+Hi, I'm an aspiring **Cybersecurity GRC Analyst** documenting my hands-on progress in Governance, Risk, and Compliance.
 
 ## Case Study Company
 All labs and deliverables in this repository use **SwiftHaul Digital Logistics** as a unified case study to apply GRC concepts to a realistic remote-first freight dispatching company.
